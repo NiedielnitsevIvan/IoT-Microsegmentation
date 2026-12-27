@@ -1,0 +1,353 @@
+source,scale,variant,item,mean,ci95,n,unit
+grid,medium,-,upper-level horizontal noise edges per topology,0.833333,0.786718,6,edges
+grid,medium,-,NVR -> controller noise edges per topology,0.5,0.669467,6,edges
+grid,medium,-,"twins, share of the noise edges",0.173499,0.018202,6,fraction
+grid,medium,pruning_only,"wLMI_reduction, four rules",0.355606,0.166013,6,fraction
+grid,medium,pruning_only,"wLMI_reduction, R1 at all levels",0.413618,0.119739,6,fraction
+grid,medium,pruning_only,FBR,0.0,0.0,6,fraction
+grid,medium,pruning_only,"margin over pruning-only, four rules",0.0,0.0,6,pp
+grid,medium,pruning_only,"margin over pruning-only, R1 at all levels",0.0,0.0,6,pp
+grid,medium,pruning_only,twins kept by the four-rule policy,1.0,0.0,6,fraction
+grid,medium,pruning_only,upper-level horizontal noise edges kept,1.0,0.0,3,fraction
+grid,medium,pruning_only,NVR -> controller noise edges kept,1.0,0.0,2,fraction
+grid,medium,pruning_only,reduction lost when upper-level horizontal edges are restored,0.0,0.0,6,pp
+grid,medium,pruning_only,reduction lost when twins are restored,0.0,0.0,6,pp
+grid,medium,pruning_only,reduction lost when false blocks are restored,0.0,0.0,6,pp
+grid,medium,pruning_only,"cameras that reach a controller, four rules",0.316667,0.393359,6,fraction
+grid,medium,pruning_only,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,medium,pruning_only,"controllers a camera reaches, four rules",0.95,1.180076,6,devices
+grid,medium,pruning_only,"actuators a camera reaches, four rules",3.666667,4.656576,6,devices
+grid,medium,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.082525,0.066594,6,fraction
+grid,medium,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.028724,0.002109,6,fraction
+grid,medium,hybrid,"wLMI_reduction, four rules",0.494715,0.11525,6,fraction
+grid,medium,hybrid,"wLMI_reduction, R1 at all levels",0.516728,0.097711,6,fraction
+grid,medium,hybrid,FBR,0.027294,0.007359,6,fraction
+grid,medium,hybrid,"margin over pruning-only, four rules",13.910883,6.134272,6,pp
+grid,medium,hybrid,"margin over pruning-only, R1 at all levels",10.311,5.736967,6,pp
+grid,medium,hybrid,twins kept by the four-rule policy,0.903831,0.064301,6,fraction
+grid,medium,hybrid,upper-level horizontal noise edges kept,0.5,0.565803,3,fraction
+grid,medium,hybrid,NVR -> controller noise edges kept,0.5,0.98,2,fraction
+grid,medium,hybrid,reduction lost when upper-level horizontal edges are restored,2.268783,3.903556,6,pp
+grid,medium,hybrid,reduction lost when twins are restored,3.616833,3.284515,6,pp
+grid,medium,hybrid,reduction lost when false blocks are restored,4.761867,4.302617,6,pp
+grid,medium,hybrid,"cameras that reach a controller, four rules",0.166667,0.326667,6,fraction
+grid,medium,hybrid,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,medium,hybrid,"controllers a camera reaches, four rules",0.333333,0.653333,6,devices
+grid,medium,hybrid,"actuators a camera reaches, four rules",1.0,1.96,6,devices
+grid,medium,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.0559,0.04152,6,fraction
+grid,medium,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.034878,0.003573,6,fraction
+grid,medium,hybrid_eigengap,"wLMI_reduction, four rules",0.422121,0.127743,6,fraction
+grid,medium,hybrid_eigengap,"wLMI_reduction, R1 at all levels",0.432705,0.119916,6,fraction
+grid,medium,hybrid_eigengap,FBR,0.015679,0.013744,6,fraction
+grid,medium,hybrid_eigengap,"margin over pruning-only, four rules",6.6515,5.590352,6,pp
+grid,medium,hybrid_eigengap,"margin over pruning-only, R1 at all levels",1.908733,0.947466,6,pp
+grid,medium,hybrid_eigengap,twins kept by the four-rule policy,0.980868,0.017716,6,fraction
+grid,medium,hybrid_eigengap,upper-level horizontal noise edges kept,0.5,0.565803,3,fraction
+grid,medium,hybrid_eigengap,NVR -> controller noise edges kept,0.0,0.0,2,fraction
+grid,medium,hybrid_eigengap,reduction lost when upper-level horizontal edges are restored,4.599867,5.715558,6,pp
+grid,medium,hybrid_eigengap,reduction lost when twins are restored,0.410767,0.375876,6,pp
+grid,medium,hybrid_eigengap,reduction lost when false blocks are restored,1.131217,0.737627,6,pp
+grid,medium,hybrid_eigengap,"cameras that reach a controller, four rules",0.0,0.0,6,fraction
+grid,medium,hybrid_eigengap,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,medium,hybrid_eigengap,"controllers a camera reaches, four rules",0.0,0.0,6,devices
+grid,medium,hybrid_eigengap,"actuators a camera reaches, four rules",0.0,0.0,6,devices
+grid,medium,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.02927,0.001786,6,fraction
+grid,medium,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.029729,0.001883,6,fraction
+grid,medium,louvain,"wLMI_reduction, four rules",0.538632,0.129413,6,fraction
+grid,medium,louvain,"wLMI_reduction, R1 at all levels",0.549863,0.119969,6,fraction
+grid,medium,louvain,FBR,0.168409,0.037805,6,fraction
+grid,medium,louvain,"margin over pruning-only, four rules",18.302617,3.757257,6,pp
+grid,medium,louvain,"margin over pruning-only, R1 at all levels",13.62455,4.653641,6,pp
+grid,medium,louvain,twins kept by the four-rule policy,0.895447,0.060263,6,fraction
+grid,medium,louvain,upper-level horizontal noise edges kept,0.5,0.565803,3,fraction
+grid,medium,louvain,NVR -> controller noise edges kept,0.0,0.0,2,fraction
+grid,medium,louvain,reduction lost when upper-level horizontal edges are restored,4.167567,5.202655,6,pp
+grid,medium,louvain,reduction lost when twins are restored,1.914117,1.119566,6,pp
+grid,medium,louvain,reduction lost when false blocks are restored,7.7311,2.203287,6,pp
+grid,medium,louvain,"cameras that reach a controller, four rules",0.0,0.0,6,fraction
+grid,medium,louvain,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,medium,louvain,"controllers a camera reaches, four rules",0.0,0.0,6,devices
+grid,medium,louvain,"actuators a camera reaches, four rules",0.0,0.0,6,devices
+grid,medium,louvain,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.037528,0.004952,6,fraction
+grid,medium,louvain,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.038206,0.004741,6,fraction
+grid,medium,greedy,"wLMI_reduction, four rules",0.535236,0.128894,6,fraction
+grid,medium,greedy,"wLMI_reduction, R1 at all levels",0.547607,0.119876,6,fraction
+grid,medium,greedy,FBR,0.134146,0.043111,6,fraction
+grid,medium,greedy,"margin over pruning-only, four rules",17.962983,4.358425,6,pp
+grid,medium,greedy,"margin over pruning-only, R1 at all levels",13.398967,3.998129,6,pp
+grid,medium,greedy,twins kept by the four-rule policy,0.878399,0.063985,6,fraction
+grid,medium,greedy,upper-level horizontal noise edges kept,0.5,0.565803,3,fraction
+grid,medium,greedy,NVR -> controller noise edges kept,0.0,0.0,2,fraction
+grid,medium,greedy,reduction lost when upper-level horizontal edges are restored,3.794383,4.849724,6,pp
+grid,medium,greedy,reduction lost when twins are restored,2.301267,0.991523,6,pp
+grid,medium,greedy,reduction lost when false blocks are restored,6.684533,1.848852,6,pp
+grid,medium,greedy,"cameras that reach a controller, four rules",0.0,0.0,6,fraction
+grid,medium,greedy,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,medium,greedy,"controllers a camera reaches, four rules",0.0,0.0,6,devices
+grid,medium,greedy,"actuators a camera reaches, four rules",0.0,0.0,6,devices
+grid,medium,greedy,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.036932,0.004519,6,fraction
+grid,medium,greedy,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.037697,0.004308,6,fraction
+grid,large,-,upper-level horizontal noise edges per topology,30.333333,10.908906,6,edges
+grid,large,-,NVR -> controller noise edges per topology,26.666667,9.34061,6,edges
+grid,large,-,"twins, share of the noise edges",0.643793,0.051738,6,fraction
+grid,large,pruning_only,"wLMI_reduction, four rules",0.350245,0.108527,6,fraction
+grid,large,pruning_only,"wLMI_reduction, R1 at all levels",0.729357,0.049094,6,fraction
+grid,large,pruning_only,FBR,0.0,0.0,6,fraction
+grid,large,pruning_only,"margin over pruning-only, four rules",0.0,0.0,6,pp
+grid,large,pruning_only,"margin over pruning-only, R1 at all levels",0.0,0.0,6,pp
+grid,large,pruning_only,twins kept by the four-rule policy,1.0,0.0,6,fraction
+grid,large,pruning_only,upper-level horizontal noise edges kept,1.0,0.0,6,fraction
+grid,large,pruning_only,NVR -> controller noise edges kept,1.0,0.0,6,fraction
+grid,large,pruning_only,reduction lost when upper-level horizontal edges are restored,0.0,0.0,6,pp
+grid,large,pruning_only,reduction lost when twins are restored,0.0,0.0,6,pp
+grid,large,pruning_only,reduction lost when false blocks are restored,0.0,0.0,6,pp
+grid,large,pruning_only,"cameras that reach a controller, four rules",0.805,0.039363,6,fraction
+grid,large,pruning_only,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,large,pruning_only,"controllers a camera reaches, four rules",14.834167,1.752899,6,devices
+grid,large,pruning_only,"actuators a camera reaches, four rules",33.94,3.808366,6,devices
+grid,large,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.63283,0.014298,6,fraction
+grid,large,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.115718,0.009407,6,fraction
+grid,large,hybrid,"wLMI_reduction, four rules",0.763838,0.047595,6,fraction
+grid,large,hybrid,"wLMI_reduction, R1 at all levels",0.766789,0.047861,6,fraction
+grid,large,hybrid,FBR,0.023849,0.0091,6,fraction
+grid,large,hybrid,"margin over pruning-only, four rules",41.359267,7.80043,6,pp
+grid,large,hybrid,"margin over pruning-only, R1 at all levels",3.74315,2.966375,6,pp
+grid,large,hybrid,twins kept by the four-rule policy,0.979057,0.013291,6,fraction
+grid,large,hybrid,upper-level horizontal noise edges kept,0.199082,0.133625,6,fraction
+grid,large,hybrid,NVR -> controller noise edges kept,0.092105,0.16078,6,fraction
+grid,large,hybrid,reduction lost when upper-level horizontal edges are restored,29.59425,6.951771,6,pp
+grid,large,hybrid,reduction lost when twins are restored,5.604217,9.712349,6,pp
+grid,large,hybrid,reduction lost when false blocks are restored,5.830833,8.523828,6,pp
+grid,large,hybrid,"cameras that reach a controller, four rules",0.116667,0.192151,6,fraction
+grid,large,hybrid,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,large,hybrid,"controllers a camera reaches, four rules",0.155833,0.26815,6,devices
+grid,large,hybrid,"actuators a camera reaches, four rules",0.108333,0.212333,6,devices
+grid,large,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.145663,0.040028,6,fraction
+grid,large,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.135401,0.022216,6,fraction
+grid,large,hybrid_eigengap,"wLMI_reduction, four rules",0.740241,0.047968,6,fraction
+grid,large,hybrid_eigengap,"wLMI_reduction, R1 at all levels",0.740241,0.047968,6,fraction
+grid,large,hybrid_eigengap,FBR,0.046317,0.019899,6,fraction
+grid,large,hybrid_eigengap,"margin over pruning-only, four rules",38.99955,6.19983,6,pp
+grid,large,hybrid_eigengap,"margin over pruning-only, R1 at all levels",1.088333,0.27599,6,pp
+grid,large,hybrid_eigengap,twins kept by the four-rule policy,0.924596,0.05961,6,fraction
+grid,large,hybrid_eigengap,upper-level horizontal noise edges kept,0.112559,0.040045,6,fraction
+grid,large,hybrid_eigengap,NVR -> controller noise edges kept,0.0,0.0,6,fraction
+grid,large,hybrid_eigengap,reduction lost when upper-level horizontal edges are restored,35.486883,6.478228,6,pp
+grid,large,hybrid_eigengap,reduction lost when twins are restored,0.3795,0.180844,6,pp
+grid,large,hybrid_eigengap,reduction lost when false blocks are restored,0.329533,0.057644,6,pp
+grid,large,hybrid_eigengap,"cameras that reach a controller, four rules",0.0,0.0,6,fraction
+grid,large,hybrid_eigengap,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,large,hybrid_eigengap,"controllers a camera reaches, four rules",0.0,0.0,6,devices
+grid,large,hybrid_eigengap,"actuators a camera reaches, four rules",0.0,0.0,6,devices
+grid,large,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.109115,0.014205,6,fraction
+grid,large,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.109115,0.014205,6,fraction
+grid,large,louvain,"wLMI_reduction, four rules",0.755673,0.04423,6,fraction
+grid,large,louvain,"wLMI_reduction, R1 at all levels",0.756447,0.044573,6,fraction
+grid,large,louvain,FBR,0.141326,0.014757,6,fraction
+grid,large,louvain,"margin over pruning-only, four rules",40.542817,6.663222,6,pp
+grid,large,louvain,"margin over pruning-only, R1 at all levels",2.7089,0.577081,6,pp
+grid,large,louvain,twins kept by the four-rule policy,0.960672,0.033874,6,fraction
+grid,large,louvain,upper-level horizontal noise edges kept,0.112559,0.040045,6,fraction
+grid,large,louvain,NVR -> controller noise edges kept,0.0,0.0,6,fraction
+grid,large,louvain,reduction lost when upper-level horizontal edges are restored,34.90985,6.158891,6,pp
+grid,large,louvain,reduction lost when twins are restored,0.5428,0.317784,6,pp
+grid,large,louvain,reduction lost when false blocks are restored,1.574717,0.382694,6,pp
+grid,large,louvain,"cameras that reach a controller, four rules",0.0,0.0,6,fraction
+grid,large,louvain,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,large,louvain,"controllers a camera reaches, four rules",0.0,0.0,6,devices
+grid,large,louvain,"actuators a camera reaches, four rules",0.0,0.0,6,devices
+grid,large,louvain,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.1218,0.011578,6,fraction
+grid,large,louvain,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.122217,0.011462,6,fraction
+grid,large,greedy,"wLMI_reduction, four rules",0.756093,0.052739,6,fraction
+grid,large,greedy,"wLMI_reduction, R1 at all levels",0.756093,0.052739,6,fraction
+grid,large,greedy,FBR,0.117843,0.033807,6,fraction
+grid,large,greedy,"margin over pruning-only, four rules",40.584733,5.792634,6,pp
+grid,large,greedy,"margin over pruning-only, R1 at all levels",2.673517,1.025894,6,pp
+grid,large,greedy,twins kept by the four-rule policy,0.976448,0.009346,6,fraction
+grid,large,greedy,upper-level horizontal noise edges kept,0.102142,0.028651,6,fraction
+grid,large,greedy,NVR -> controller noise edges kept,0.0,0.0,6,fraction
+grid,large,greedy,reduction lost when upper-level horizontal edges are restored,35.199783,6.614311,6,pp
+grid,large,greedy,reduction lost when twins are restored,0.794683,0.694109,6,pp
+grid,large,greedy,reduction lost when false blocks are restored,1.508383,0.866719,6,pp
+grid,large,greedy,"cameras that reach a controller, four rules",0.0,0.0,6,fraction
+grid,large,greedy,"cameras that reach a controller, R1 at all levels",0.0,0.0,6,fraction
+grid,large,greedy,"controllers a camera reaches, four rules",0.0,0.0,6,devices
+grid,large,greedy,"actuators a camera reaches, four rules",0.0,0.0,6,devices
+grid,large,greedy,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.126234,0.008991,6,fraction
+grid,large,greedy,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.126234,0.008991,6,fraction
+fresh,medium,-,upper-level horizontal noise edges per topology,0.5,0.220984,60,edges
+fresh,medium,-,NVR -> controller noise edges per topology,0.4,0.181632,60,edges
+fresh,medium,-,"twins, share of the noise edges",0.175385,0.006124,60,fraction
+fresh,medium,pruning_only,"wLMI_reduction, four rules",0.349266,0.035185,60,fraction
+fresh,medium,pruning_only,"wLMI_reduction, R1 at all levels",0.384832,0.031161,60,fraction
+fresh,medium,pruning_only,FBR,0.0,0.0,60,fraction
+fresh,medium,pruning_only,"margin over pruning-only, four rules",0.0,0.0,60,pp
+fresh,medium,pruning_only,"margin over pruning-only, R1 at all levels",0.0,0.0,60,pp
+fresh,medium,pruning_only,twins kept by the four-rule policy,1.0,0.0,60,fraction
+fresh,medium,pruning_only,upper-level horizontal noise edges kept,1.0,0.0,19,fraction
+fresh,medium,pruning_only,NVR -> controller noise edges kept,1.0,0.0,18,fraction
+fresh,medium,pruning_only,reduction lost when upper-level horizontal edges are restored,0.0,0.0,60,pp
+fresh,medium,pruning_only,reduction lost when twins are restored,0.0,0.0,60,pp
+fresh,medium,pruning_only,reduction lost when false blocks are restored,0.0,0.0,60,pp
+fresh,medium,pruning_only,"cameras that reach a controller, four rules",0.2725,0.10701,60,fraction
+fresh,medium,pruning_only,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,medium,pruning_only,"controllers a camera reaches, four rules",0.804167,0.317798,60,devices
+fresh,medium,pruning_only,"actuators a camera reaches, four rules",2.995833,1.201186,60,devices
+fresh,medium,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.074817,0.01803,60,fraction
+fresh,medium,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.029124,0.00055,60,fraction
+fresh,medium,hybrid,"wLMI_reduction, four rules",0.442154,0.03365,60,fraction
+fresh,medium,hybrid,"wLMI_reduction, R1 at all levels",0.448252,0.033807,60,fraction
+fresh,medium,hybrid,FBR,0.028049,0.003491,60,fraction
+fresh,medium,hybrid,"margin over pruning-only, four rules",9.28879,1.539734,60,pp
+fresh,medium,hybrid,"margin over pruning-only, R1 at all levels",6.342077,0.976106,60,pp
+fresh,medium,hybrid,twins kept by the four-rule policy,0.930561,0.016853,60,fraction
+fresh,medium,hybrid,upper-level horizontal noise edges kept,0.482456,0.205838,19,fraction
+fresh,medium,hybrid,NVR -> controller noise edges kept,0.444444,0.236213,18,fraction
+fresh,medium,hybrid,reduction lost when upper-level horizontal edges are restored,1.79775,1.034758,60,pp
+fresh,medium,hybrid,reduction lost when twins are restored,1.86283,0.551631,60,pp
+fresh,medium,hybrid,reduction lost when false blocks are restored,2.74522,0.732635,60,pp
+fresh,medium,hybrid,"cameras that reach a controller, four rules",0.125833,0.082174,60,fraction
+fresh,medium,hybrid,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,medium,hybrid,"controllers a camera reaches, four rules",0.241667,0.181843,60,devices
+fresh,medium,hybrid,"actuators a camera reaches, four rules",0.4325,0.447676,60,devices
+fresh,medium,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.043138,0.008849,60,fraction
+fresh,medium,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.032702,0.000838,60,fraction
+fresh,medium,hybrid_eigengap,"wLMI_reduction, four rules",0.411348,0.03168,60,fraction
+fresh,medium,hybrid_eigengap,"wLMI_reduction, R1 at all levels",0.412077,0.031634,60,fraction
+fresh,medium,hybrid_eigengap,FBR,0.017422,0.002949,60,fraction
+fresh,medium,hybrid_eigengap,"margin over pruning-only, four rules",6.208175,1.471896,60,pp
+fresh,medium,hybrid_eigengap,"margin over pruning-only, R1 at all levels",2.724493,0.728161,60,pp
+fresh,medium,hybrid_eigengap,twins kept by the four-rule policy,0.972815,0.010582,60,fraction
+fresh,medium,hybrid_eigengap,upper-level horizontal noise edges kept,0.166667,0.127378,19,fraction
+fresh,medium,hybrid_eigengap,NVR -> controller noise edges kept,0.0,0.0,18,fraction
+fresh,medium,hybrid_eigengap,reduction lost when upper-level horizontal edges are restored,3.302858,1.323626,60,pp
+fresh,medium,hybrid_eigengap,reduction lost when twins are restored,0.860085,0.426446,60,pp
+fresh,medium,hybrid_eigengap,reduction lost when false blocks are restored,1.35487,0.364325,60,pp
+fresh,medium,hybrid_eigengap,"cameras that reach a controller, four rules",0.0,0.0,60,fraction
+fresh,medium,hybrid_eigengap,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,medium,hybrid_eigengap,"controllers a camera reaches, four rules",0.0,0.0,60,devices
+fresh,medium,hybrid_eigengap,"actuators a camera reaches, four rules",0.0,0.0,60,devices
+fresh,medium,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.030563,0.000765,60,fraction
+fresh,medium,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.0306,0.000768,60,fraction
+fresh,medium,louvain,"wLMI_reduction, four rules",0.516494,0.032549,60,fraction
+fresh,medium,louvain,"wLMI_reduction, R1 at all levels",0.517165,0.032509,60,fraction
+fresh,medium,louvain,FBR,0.167712,0.011868,60,fraction
+fresh,medium,louvain,"margin over pruning-only, four rules",16.72272,1.311499,60,pp
+fresh,medium,louvain,"margin over pruning-only, R1 at all levels",13.233302,1.074493,60,pp
+fresh,medium,louvain,twins kept by the four-rule policy,0.867757,0.020623,60,fraction
+fresh,medium,louvain,upper-level horizontal noise edges kept,0.140351,0.12305,19,fraction
+fresh,medium,louvain,NVR -> controller noise edges kept,0.0,0.0,18,fraction
+fresh,medium,louvain,reduction lost when upper-level horizontal edges are restored,2.803207,1.138821,60,pp
+fresh,medium,louvain,reduction lost when twins are restored,2.624725,0.515763,60,pp
+fresh,medium,louvain,reduction lost when false blocks are restored,7.028475,0.594731,60,pp
+fresh,medium,louvain,"cameras that reach a controller, four rules",0.0,0.0,60,fraction
+fresh,medium,louvain,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,medium,louvain,"controllers a camera reaches, four rules",0.0,0.0,60,devices
+fresh,medium,louvain,"actuators a camera reaches, four rules",0.0,0.0,60,devices
+fresh,medium,louvain,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.037169,0.001179,60,fraction
+fresh,medium,louvain,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.037213,0.001171,60,fraction
+fresh,medium,greedy,"wLMI_reduction, four rules",0.515578,0.032186,60,fraction
+fresh,medium,greedy,"wLMI_reduction, R1 at all levels",0.516249,0.032162,60,fraction
+fresh,medium,greedy,FBR,0.130894,0.009873,60,fraction
+fresh,medium,greedy,"margin over pruning-only, four rules",16.631198,1.237165,60,pp
+fresh,medium,greedy,"margin over pruning-only, R1 at all levels",13.141778,1.03563,60,pp
+fresh,medium,greedy,twins kept by the four-rule policy,0.840094,0.020999,60,fraction
+fresh,medium,greedy,upper-level horizontal noise edges kept,0.140351,0.12305,19,fraction
+fresh,medium,greedy,NVR -> controller noise edges kept,0.0,0.0,18,fraction
+fresh,medium,greedy,reduction lost when upper-level horizontal edges are restored,2.643598,1.113431,60,pp
+fresh,medium,greedy,reduction lost when twins are restored,2.747528,0.467018,60,pp
+fresh,medium,greedy,reduction lost when false blocks are restored,6.075178,0.50737,60,pp
+fresh,medium,greedy,"cameras that reach a controller, four rules",0.0,0.0,60,fraction
+fresh,medium,greedy,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,medium,greedy,"controllers a camera reaches, four rules",0.0,0.0,60,devices
+fresh,medium,greedy,"actuators a camera reaches, four rules",0.0,0.0,60,devices
+fresh,medium,greedy,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.036514,0.001117,60,fraction
+fresh,medium,greedy,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.03656,0.001112,60,fraction
+fresh,large,-,upper-level horizontal noise edges per topology,29.516667,3.366408,60,edges
+fresh,large,-,NVR -> controller noise edges per topology,25.25,2.906636,60,edges
+fresh,large,-,"twins, share of the noise edges",0.650542,0.015168,60,fraction
+fresh,large,pruning_only,"wLMI_reduction, four rules",0.316109,0.027406,60,fraction
+fresh,large,pruning_only,"wLMI_reduction, R1 at all levels",0.696969,0.016181,60,fraction
+fresh,large,pruning_only,FBR,0.0,0.0,60,fraction
+fresh,large,pruning_only,"margin over pruning-only, four rules",0.0,0.0,60,pp
+fresh,large,pruning_only,"margin over pruning-only, R1 at all levels",0.0,0.0,60,pp
+fresh,large,pruning_only,twins kept by the four-rule policy,1.0,0.0,60,fraction
+fresh,large,pruning_only,upper-level horizontal noise edges kept,1.0,0.0,60,fraction
+fresh,large,pruning_only,NVR -> controller noise edges kept,1.0,0.0,60,fraction
+fresh,large,pruning_only,reduction lost when upper-level horizontal edges are restored,0.0,0.0,60,pp
+fresh,large,pruning_only,reduction lost when twins are restored,0.0,0.0,60,pp
+fresh,large,pruning_only,reduction lost when false blocks are restored,0.0,0.0,60,pp
+fresh,large,pruning_only,"cameras that reach a controller, four rules",0.754583,0.018728,60,fraction
+fresh,large,pruning_only,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,large,pruning_only,"controllers a camera reaches, four rules",13.276833,0.816669,60,devices
+fresh,large,pruning_only,"actuators a camera reaches, four rules",29.925,1.740824,60,devices
+fresh,large,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.610995,0.006693,60,fraction
+fresh,large,pruning_only,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.120606,0.004962,60,fraction
+fresh,large,hybrid,"wLMI_reduction, four rules",0.725718,0.015503,60,fraction
+fresh,large,hybrid,"wLMI_reduction, R1 at all levels",0.729712,0.01549,60,fraction
+fresh,large,hybrid,FBR,0.032072,0.003237,60,fraction
+fresh,large,hybrid,"margin over pruning-only, four rules",40.96095,1.690936,60,pp
+fresh,large,hybrid,"margin over pruning-only, R1 at all levels",3.274333,0.706466,60,pp
+fresh,large,hybrid,twins kept by the four-rule policy,0.979907,0.004033,60,fraction
+fresh,large,hybrid,upper-level horizontal noise edges kept,0.207717,0.032653,60,fraction
+fresh,large,hybrid,NVR -> controller noise edges kept,0.07732,0.041633,60,fraction
+fresh,large,hybrid,reduction lost when upper-level horizontal edges are restored,32.136305,1.76545,60,pp
+fresh,large,hybrid,reduction lost when twins are restored,3.225737,1.597578,60,pp
+fresh,large,hybrid,reduction lost when false blocks are restored,4.267218,1.851722,60,pp
+fresh,large,hybrid,"cameras that reach a controller, four rules",0.116333,0.055716,60,fraction
+fresh,large,hybrid,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,large,hybrid,"controllers a camera reaches, four rules",0.16925,0.097271,60,devices
+fresh,large,hybrid,"actuators a camera reaches, four rules",0.032167,0.036571,60,devices
+fresh,large,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.144083,0.012127,60,fraction
+fresh,large,hybrid,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.136353,0.008289,60,fraction
+fresh,large,hybrid_eigengap,"wLMI_reduction, four rules",0.711598,0.015444,60,fraction
+fresh,large,hybrid_eigengap,"wLMI_reduction, R1 at all levels",0.713239,0.015426,60,fraction
+fresh,large,hybrid_eigengap,FBR,0.033581,0.006005,60,fraction
+fresh,large,hybrid_eigengap,"margin over pruning-only, four rules",39.548967,1.625736,60,pp
+fresh,large,hybrid_eigengap,"margin over pruning-only, R1 at all levels",1.627007,0.680402,60,pp
+fresh,large,hybrid_eigengap,twins kept by the four-rule policy,0.964462,0.012515,60,fraction
+fresh,large,hybrid_eigengap,upper-level horizontal noise edges kept,0.149167,0.015315,60,fraction
+fresh,large,hybrid_eigengap,NVR -> controller noise edges kept,0.005409,0.007436,60,fraction
+fresh,large,hybrid_eigengap,reduction lost when upper-level horizontal edges are restored,34.964628,1.606806,60,pp
+fresh,large,hybrid_eigengap,reduction lost when twins are restored,1.190492,0.896055,60,pp
+fresh,large,hybrid_eigengap,reduction lost when false blocks are restored,1.093103,0.79602,60,pp
+fresh,large,hybrid_eigengap,"cameras that reach a controller, four rules",0.014917,0.020524,60,fraction
+fresh,large,hybrid_eigengap,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,large,hybrid_eigengap,"controllers a camera reaches, four rules",0.014917,0.020524,60,devices
+fresh,large,hybrid_eigengap,"actuators a camera reaches, four rules",0.0,0.0,60,devices
+fresh,large,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.12288,0.006255,60,fraction
+fresh,large,hybrid_eigengap,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.123164,0.006452,60,fraction
+fresh,large,louvain,"wLMI_reduction, four rules",0.731641,0.013925,60,fraction
+fresh,large,louvain,"wLMI_reduction, R1 at all levels",0.733304,0.013823,60,fraction
+fresh,large,louvain,FBR,0.134001,0.006339,60,fraction
+fresh,large,louvain,"margin over pruning-only, four rules",41.553282,1.651508,60,pp
+fresh,large,louvain,"margin over pruning-only, R1 at all levels",3.633488,0.727569,60,pp
+fresh,large,louvain,twins kept by the four-rule policy,0.96035,0.008983,60,fraction
+fresh,large,louvain,upper-level horizontal noise edges kept,0.140095,0.012646,60,fraction
+fresh,large,louvain,NVR -> controller noise edges kept,0.0,0.0,60,fraction
+fresh,large,louvain,reduction lost when upper-level horizontal edges are restored,33.432618,1.571596,60,pp
+fresh,large,louvain,reduction lost when twins are restored,0.838887,0.204208,60,pp
+fresh,large,louvain,reduction lost when false blocks are restored,1.860732,0.268062,60,pp
+fresh,large,louvain,"cameras that reach a controller, four rules",0.0,0.0,60,fraction
+fresh,large,louvain,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,large,louvain,"controllers a camera reaches, four rules",0.0,0.0,60,devices
+fresh,large,louvain,"actuators a camera reaches, four rules",0.0,0.0,60,devices
+fresh,large,louvain,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.130675,0.007773,60,fraction
+fresh,large,louvain,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.131568,0.007938,60,fraction
+fresh,large,greedy,"wLMI_reduction, four rules",0.728845,0.015626,60,fraction
+fresh,large,greedy,"wLMI_reduction, R1 at all levels",0.730569,0.015497,60,fraction
+fresh,large,greedy,FBR,0.128939,0.008205,60,fraction
+fresh,large,greedy,"margin over pruning-only, four rules",41.273647,1.487016,60,pp
+fresh,large,greedy,"margin over pruning-only, R1 at all levels",3.36004,0.423639,60,pp
+fresh,large,greedy,twins kept by the four-rule policy,0.968588,0.005515,60,fraction
+fresh,large,greedy,upper-level horizontal noise edges kept,0.145685,0.013579,60,fraction
+fresh,large,greedy,NVR -> controller noise edges kept,0.0,0.0,60,fraction
+fresh,large,greedy,reduction lost when upper-level horizontal edges are restored,33.775542,1.334801,60,pp
+fresh,large,greedy,reduction lost when twins are restored,0.71448,0.117591,60,pp
+fresh,large,greedy,reduction lost when false blocks are restored,1.768907,0.143366,60,pp
+fresh,large,greedy,"cameras that reach a controller, four rules",0.0,0.0,60,fraction
+fresh,large,greedy,"cameras that reach a controller, R1 at all levels",0.0,0.0,60,fraction
+fresh,large,greedy,"controllers a camera reaches, four rules",0.0,0.0,60,devices
+fresh,large,greedy,"actuators a camera reaches, four rules",0.0,0.0,60,devices
+fresh,large,greedy,"share of the policy's wLMI that starts at cameras and NVRs, four rules",0.130406,0.005512,60,fraction
+fresh,large,greedy,"share of the policy's wLMI that starts at cameras and NVRs, R1 at all levels",0.131279,0.005629,60,fraction

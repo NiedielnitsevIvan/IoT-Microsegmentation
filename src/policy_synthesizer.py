@@ -3,12 +3,11 @@ Module creates security policies for IoT networks.
 """
 
 import pandas as pd
-import numpy as np
 import networkx as nx
-from typing import Dict, List, Tuple
+from typing import Dict, List, Optional, Tuple
 from pathlib import Path
-from sklearn.cluster import SpectralClustering
 
+from cluster_selection import eigengap_select_k, spectral_labels
 from constants import Role
 from iot_models import DeviceFactory, IoTDevice
 
@@ -33,9 +32,15 @@ class PolicySynthesizer:
         topo_json: Dict,
         seed: int,
         noise_scale: float,
-        n_clusters: int = 4,
+        n_clusters: Optional[int] = 4,
         whitelist_roles: List[Role] = None,
     ):
+        """
+        Args:
+            n_clusters: number of spectral clusters. Pass None to select it
+                automatically with the eigengap heuristic (see
+                cluster_selection.eigengap_select_k).
+        """
         self.out_filepath = out_filepath
         self.topo_json = topo_json
         self.nodes = topo_json["nodes"]
@@ -43,6 +48,10 @@ class PolicySynthesizer:
 
         self.seed = seed
         self.noise_scale = noise_scale
+        if n_clusters is None:
+            n_clusters, info = eigengap_select_k(topo_json)
+            print(f"[cluster_selection] eigengap picked n_clusters={n_clusters} "
+                  f"(gap={info['gap']:.4f}, search range {info['k_min']}..{info['k_max']})")
         self.n_clusters = n_clusters
         self.whitelist_roles = whitelist_roles
 
@@ -122,42 +131,13 @@ class PolicySynthesizer:
         """
         whitelist_roles = set(self.whitelist_roles) if self.whitelist_roles else self.DEFAULT_WHITELIST_ROLES
 
-        node_ids = sorted([n["id"] for n in self.nodes])
-        node_idx_map = {
-            nid: i
-            for i, nid in enumerate(node_ids)
-        }
-        n_nodes = len(node_ids)
-
         # Calculate whitelist nodes based on their roles
         whitelist_nodes = set()
         for n in self.nodes:
             if n["role"] in whitelist_roles:
                 whitelist_nodes.add(n["id"])
 
-        # Building an adjacency matrix
-        adj_matrix = np.zeros((n_nodes, n_nodes))
-        for edge in self.raw_edges:
-            u, v = edge["src"], edge["dst"]
-            if u in node_idx_map and v in node_idx_map:
-                idx_u, idx_v = node_idx_map[u], node_idx_map[v]
-                # The graph is considered non-oriented for clustering.
-                adj_matrix[idx_u][idx_v] = 1
-                adj_matrix[idx_v][idx_u] = 1
-
-        sc = SpectralClustering(
-            n_clusters=self.n_clusters,
-            affinity="precomputed",  # as we provide already computed adjacency matrix
-            n_init=100,  # increase the number of iterations to reduce randomness and minimize incorrect starting points
-            assign_labels="discretize",  # replaces k-means with an iterative algorithm for better stability
-            random_state=self.seed,  # seed for reproducibility
-        )
-        labels = sc.fit_predict(adj_matrix)
-
-        node_cluster = {
-            node_ids[i]: int(labels[i])
-            for i in range(n_nodes)
-        }
+        node_cluster = spectral_labels(self.topo_json, self.seed, self.n_clusters)
 
         candidates = []
         seen_edges = set()

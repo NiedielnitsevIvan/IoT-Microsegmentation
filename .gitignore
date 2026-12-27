@@ -22,3 +22,7 @@ scale_merged_metrics/
 
 # Per-run auto-generated thumbnail charts (regenerable by src/main.py)
 metrics_*_plot.png
+
+# Manuscript sources and submission files — never publish
+_backup/
+jec_submission/

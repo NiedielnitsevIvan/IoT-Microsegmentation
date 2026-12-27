@@ -1,0 +1,125 @@
+section,scale,item,mean,ci95,n,unit
+selection,small,k_auto == k_true (count),3.0,0.0,150,topologies
+selection,medium,k_auto == k_true (count),0.0,0.0,150,topologies
+selection,large,k_auto == k_true (count),0.0,0.0,150,topologies
+selection,large,k_auto <= 4 at sigma 1 (count),26.0,0.0,30,topologies
+selection,large,k_auto <= 4 at sigma 2 (count),0.0,0.0,30,topologies
+selection,large,k_auto <= 4 at sigma 3 (count),4.0,0.0,30,topologies
+selection,large,k_auto <= 4 at sigma 4 (count),20.0,0.0,30,topologies
+selection,large,k_auto <= 4 at sigma 5 (count),30.0,0.0,30,topologies
+level,medium,FBR pruning_only,0.0,0.0,60,fraction
+level,medium,wLMI_reduction pruning_only,0.349266,0.035185,60,fraction
+level,medium,segments pruning_only,0.0,0.0,60,segments
+level,medium,FBR hybrid,0.028049,0.003491,60,fraction
+level,medium,wLMI_reduction hybrid,0.442154,0.03365,60,fraction
+level,medium,segments hybrid,4.0,0.0,60,segments
+level,medium,FBR hybrid_eigengap,0.017422,0.002949,60,fraction
+level,medium,wLMI_reduction hybrid_eigengap,0.411348,0.03168,60,fraction
+level,medium,segments hybrid_eigengap,7.083333,0.070525,60,segments
+level,medium,FBR spectral_matched,0.045006,0.006483,60,fraction
+level,medium,wLMI_reduction spectral_matched,0.4767,0.029428,60,fraction
+level,medium,segments spectral_matched,8.466667,0.235102,60,segments
+level,medium,FBR louvain,0.167712,0.011868,60,fraction
+level,medium,wLMI_reduction louvain,0.516494,0.032549,60,fraction
+level,medium,segments louvain,8.466667,0.235102,60,segments
+level,medium,FBR greedy,0.130894,0.009873,60,fraction
+level,medium,wLMI_reduction greedy,0.515578,0.032186,60,fraction
+level,medium,segments greedy,7.8,0.196553,60,segments
+level,medium,FBR eigengap_kmeans,0.010104,0.002064,60,fraction
+level,medium,wLMI_reduction eigengap_kmeans,0.405529,0.030649,60,fraction
+level,medium,segments eigengap_kmeans,7.083333,0.070525,60,segments
+level,medium,FBR eigengap_qr,0.012892,0.002479,60,fraction
+level,medium,wLMI_reduction eigengap_qr,0.411291,0.031727,60,fraction
+level,medium,segments eigengap_qr,7.083333,0.070525,60,segments
+ordering,medium,eigengap FBR < all modularity baselines (count),60.0,0.0,60,topologies
+ordering,medium,eigengap FBR < louvain (count),60.0,0.0,60,topologies
+ordering,medium,eigengap FBR < greedy (count),60.0,0.0,60,topologies
+ordering,medium,eigengap FBR < oracle (count),45.0,0.0,60,topologies
+ordering,medium,eigengap FBR == oracle (count),4.0,0.0,60,topologies
+paired,medium,FBR hybrid_eigengap - hybrid,-1.062723,0.387351,60,pp
+paired,medium,wLMI_reduction hybrid_eigengap - hybrid,-3.080615,1.28666,60,pp
+paired,medium,FBR hybrid_eigengap - louvain,-15.02904,1.113969,60,pp
+paired,medium,wLMI_reduction hybrid_eigengap - louvain,-10.514545,1.009542,60,pp
+paired,medium,FBR hybrid_eigengap - greedy,-11.347272,0.932261,60,pp
+paired,medium,wLMI_reduction hybrid_eigengap - greedy,-10.423023,1.051201,60,pp
+paired,medium,FBR hybrid_eigengap - pruning_only,1.742163,0.294879,60,pp
+paired,medium,wLMI_reduction hybrid_eigengap - pruning_only,6.208175,1.471896,60,pp
+paired,medium,FBR spectral_matched - hybrid_eigengap,2.758417,0.64099,60,pp
+paired,medium,wLMI_reduction spectral_matched - hybrid_eigengap,6.535198,1.576285,60,pp
+paired,medium,FBR eigengap_kmeans - hybrid_eigengap,-0.731715,0.228241,60,pp
+paired,medium,wLMI_reduction eigengap_kmeans - hybrid_eigengap,-0.581918,0.383445,60,pp
+paired,medium,FBR eigengap_qr - hybrid_eigengap,-0.452963,0.145461,60,pp
+paired,medium,wLMI_reduction eigengap_qr - hybrid_eigengap,-0.005662,0.248845,60,pp
+spread,medium,within-cell SD of wLMI_reduction at sigma 2 (mean over variants),0.115744,0.0,30,fraction
+spread,medium,within-cell SD of wLMI_reduction at sigma 3 (mean over variants),0.092168,0.0,30,fraction
+segments,medium,eigengap segments of kind sensing (total),300.0,0.0,60,segments
+segments,medium,eigengap segments of kind video (total),60.0,0.0,60,segments
+segments,medium,eigengap segments of kind control (total),65.0,0.0,60,segments
+segments,medium,eigengap segments of kind mixed (total),0.0,0.0,60,segments
+segments,medium,eigengap segments of kind other (total),0.0,0.0,60,segments
+segments,medium,eigengap partitions without a mixed segment (count),60.0,0.0,60,topologies
+selection,medium,k_auto == 7 at the operating range (count),55.0,0.0,60,topologies
+collapse,medium,operating-range topologies with k_auto <= 4 (count),0.0,0.0,60,topologies
+level,large,FBR pruning_only,0.0,0.0,60,fraction
+level,large,wLMI_reduction pruning_only,0.316109,0.027406,60,fraction
+level,large,segments pruning_only,0.0,0.0,60,segments
+level,large,FBR hybrid,0.032072,0.003237,60,fraction
+level,large,wLMI_reduction hybrid,0.725718,0.015503,60,fraction
+level,large,segments hybrid,12.0,0.0,60,segments
+level,large,FBR hybrid_eigengap,0.033581,0.006005,60,fraction
+level,large,wLMI_reduction hybrid_eigengap,0.711598,0.015444,60,fraction
+level,large,segments hybrid_eigengap,20.216667,1.299526,60,segments
+level,large,FBR spectral_matched,0.029268,0.003289,60,fraction
+level,large,wLMI_reduction spectral_matched,0.722325,0.01574,60,fraction
+level,large,segments spectral_matched,14.983333,0.410107,60,segments
+level,large,FBR louvain,0.134001,0.006339,60,fraction
+level,large,wLMI_reduction louvain,0.731641,0.013925,60,fraction
+level,large,segments louvain,15.0,0.408804,60,segments
+level,large,FBR greedy,0.128939,0.008205,60,fraction
+level,large,wLMI_reduction greedy,0.728845,0.015626,60,fraction
+level,large,segments greedy,14.683333,0.377018,60,segments
+level,large,FBR eigengap_kmeans,0.057626,0.006212,60,fraction
+level,large,wLMI_reduction eigengap_kmeans,0.706911,0.015576,60,fraction
+level,large,segments eigengap_kmeans,20.233333,1.30059,60,segments
+level,large,FBR eigengap_qr,0.034935,0.005442,60,fraction
+level,large,wLMI_reduction eigengap_qr,0.71367,0.0154,60,fraction
+level,large,segments eigengap_qr,20.233333,1.30059,60,segments
+ordering,large,eigengap FBR < all modularity baselines (count),60.0,0.0,60,topologies
+ordering,large,eigengap FBR < louvain (count),60.0,0.0,60,topologies
+ordering,large,eigengap FBR < greedy (count),60.0,0.0,60,topologies
+ordering,large,eigengap FBR < oracle (count),34.0,0.0,60,topologies
+ordering,large,eigengap FBR == oracle (count),2.0,0.0,60,topologies
+paired,large,FBR hybrid_eigengap - hybrid,0.150838,0.644058,60,pp
+paired,large,wLMI_reduction hybrid_eigengap - hybrid,-1.411983,0.7649,60,pp
+paired,large,FBR hybrid_eigengap - louvain,-10.042063,0.795783,60,pp
+paired,large,wLMI_reduction hybrid_eigengap - louvain,-2.004315,0.797017,60,pp
+paired,large,FBR hybrid_eigengap - greedy,-9.53584,0.915975,60,pp
+paired,large,wLMI_reduction hybrid_eigengap - greedy,-1.72468,0.731723,60,pp
+paired,large,FBR hybrid_eigengap - pruning_only,3.35808,0.600488,60,pp
+paired,large,wLMI_reduction hybrid_eigengap - pruning_only,39.548967,1.625736,60,pp
+paired,large,FBR spectral_matched - hybrid_eigengap,-0.431242,0.651524,60,pp
+paired,large,wLMI_reduction spectral_matched - hybrid_eigengap,1.072672,0.699628,60,pp
+paired,large,FBR eigengap_kmeans - hybrid_eigengap,2.4045,0.282497,60,pp
+paired,large,wLMI_reduction eigengap_kmeans - hybrid_eigengap,-0.468723,0.150884,60,pp
+paired,large,FBR eigengap_qr - hybrid_eigengap,0.135432,0.108749,60,pp
+paired,large,wLMI_reduction eigengap_qr - hybrid_eigengap,0.207177,0.089558,60,pp
+spread,large,within-cell SD of wLMI_reduction at sigma 2 (mean over variants),0.047625,0.0,30,fraction
+spread,large,within-cell SD of wLMI_reduction at sigma 3 (mean over variants),0.031281,0.0,30,fraction
+segments,large,eigengap segments of kind sensing (total),1068.0,0.0,60,segments
+segments,large,eigengap segments of kind video (total),77.0,0.0,60,segments
+segments,large,eigengap segments of kind control (total),60.0,0.0,60,segments
+segments,large,eigengap segments of kind mixed (total),8.0,0.0,60,segments
+segments,large,eigengap segments of kind other (total),0.0,0.0,60,segments
+segments,large,eigengap partitions without a mixed segment (count),54.0,0.0,60,topologies
+selection,large,k_auto == 22 at the operating range (count),18.0,0.0,60,topologies
+collapse,large,operating-range topologies with k_auto <= 4 (count),4.0,0.0,60,topologies
+collapse,large,FBR hybrid_eigengap where k_auto <= 4,0.01031,0.002896,4,fraction
+collapse,large,wLMI_reduction hybrid_eigengap where k_auto <= 4,0.765335,0.013762,4,fraction
+collapse,large,FBR hybrid where k_auto <= 4,0.04124,0.009094,4,fraction
+collapse,large,wLMI_reduction hybrid where k_auto <= 4,0.783166,0.016116,4,fraction
+collapse,large,FBR pruning_only where k_auto <= 4,0.0,0.0,4,fraction
+collapse,large,wLMI_reduction pruning_only where k_auto <= 4,0.419394,0.043668,4,fraction
+collapse,large,FBR hybrid_eigengap where k_auto > 4,0.035243,0.006206,56,fraction
+collapse,large,wLMI_reduction hybrid_eigengap where k_auto > 4,0.70776,0.016061,56,fraction
+collapse,large,FBR hybrid where k_auto > 4,0.031418,0.003358,56,fraction
+collapse,large,wLMI_reduction hybrid where k_auto > 4,0.721615,0.01605,56,fraction
