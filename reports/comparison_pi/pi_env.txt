@@ -1,0 +1,19 @@
+python 3.13.5  Linux-6.18.65+rpt-rpi-v8-aarch64-with-glibc2.41
+cpus 4
+model Raspberry Pi 4 Model B Rev 1.4
+numpy 2.4.0
+scipy 1.16.3
+scikit-learn 1.8.0
+networkx 3.6.1
+igraph 1.0.0
+leidenalg 0.12.0
+blas openblas 0.3.30 threads=4 cortexa57
+blas openblas 0.3.29.dev threads=4 cortexa57
+
+total        used        free      shared  buff/cache   available
+Mem:            3794         378        2134          29        1379        3416
+Swap:           2047           0        2047
+
+commit 5eba471
+
+after the run: throttled=0x0  temp=44.3'C
